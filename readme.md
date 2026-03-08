@@ -1,4 +1,4 @@
-#Canberra Garden
+# Canberra Garden
 A seed sowing calendar for edible species, calibrated for the Canberra region.
 
 Data:
